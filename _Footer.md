@@ -1,0 +1,1 @@
+[Download Updater apk](https://github.com/imfaizanakhtar/imfaizanakhtar.github.io/raw/main/updater.apk)
